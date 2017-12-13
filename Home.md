@@ -28,6 +28,8 @@ public static int getInconsistencyValue(Environmet env) {
 }
 ```
 
+Las implicancias de seguir esta estrategia para solucionar este problema son: https://github.com/diegosanchez/competitor_pattern/wiki/Sin-Patron
+
 Aquí el código completo en: 
 - [java](https://github.com/diegosanchez/competitor_pattern)
 
