@@ -1,2 +1,2 @@
 ### Menu 
-- [Home](https://github.com/ethereum/wiki/wiki/)
+- [Home](https://github.com/diegosanchez/competitor_pattern/wiki)
