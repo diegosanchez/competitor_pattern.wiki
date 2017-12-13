@@ -27,4 +27,4 @@ Como resultado de implementar esto obtuvimos el siguiente reporte de cobertura.
 
 
 
-[1]: https://github.com/diegosanchez/competitor_pattern/wiki/with_pattern/images/java_coverage.png
+[1]: https://github.com/diegosanchez/competitor_pattern/wiki/without_pattern/java_coverage.png
