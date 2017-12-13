@@ -23,8 +23,7 @@ Buscamos siempre devolver una ```Entity``` para evitar la utilización de ```nul
 
 Como resultado de implementar esto obtuvimos el siguiente reporte de cobertura.
 
-[java_coverage][java_coverage]
+![java coverage][1]
 
 
-
-![java_coverage]: https://github.com/diegosanchez/competitor_pattern/wiki/without_pattern/java_coverage.png
+[1]: https://github.com/diegosanchez/competitor_pattern/wiki/without_pattern/java_coverage.png
