@@ -1,1 +1,0 @@
-En Java sin patrón
