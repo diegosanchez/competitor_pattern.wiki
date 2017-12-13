@@ -1,6 +1,6 @@
 Qué motivó el patrón:
 
-Dada una colección de elementos queremos reducirla ([reduce][reduce] - [PF][FP]) a un único elemento de la colección buscando:
+Dada una colección de elementos queremos reducirla ([reduce o fold][reduce] - [PF][FP]) a un único elemento de la colección buscando:
 - La lógica de la selección es potestad de los elementos.
 - Evitar la utilización del ```if``` debido a como afecta negativamente la métrica de cobertura.
 
