@@ -1,0 +1,10 @@
+Al encarar la solución haciendo uso del if mediante la exposición de un mensaje (```happens```) trae aparejado los siguientes problemas:
+- La mayoría de las veces que encontramos un método que devuelve un valor ```boolean``` existe un tercero consultando esto y tomando desiciones al respecto. Viola el principio de [Tell Don't Ask](https://martinfowler.com/bliki/TellDontAsk.html).
+- De lo anterior se desprende una baja de cobertura que se subsana aumentando los casos de pruebas.
+- La decisión de quién es el ganador se toma en un lugar externo a las entidades que compiten,
+ en este ejemplo ([EntityLeakCollection][EntityLeakCollection]) interpela a las Entidades ([EntityBiz][EntityBiz], [EntityQux][EntityQux]) vía algún método que ellas exponen.
+- El punto anterior conlleva un riesgo potencial de violar el ocultamiento de la información.
+
+[EntityBiz]: https://github.com/diegosanchez/competitor_pattern/blob/master/java/src/main/java/com/fiuba/app/reduceCoverageLeak/EntityBiz.java
+[EntityQux]: https://github.com/diegosanchez/competitor_pattern/blob/master/java/src/main/java/com/fiuba/app/reduceCoverageLeak/EntityQux.java
+[EntityLeakCollection]: (https://github.com/diegosanchez/competitor_pattern/blob/master/java/src/main/java/com/fiuba/app/reduceCoverageLeak/EntityLeakCollection.java#L16)
