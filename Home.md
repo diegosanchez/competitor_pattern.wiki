@@ -1,5 +1,9 @@
 Qué motivó el patrón:
 
+Dada una colección de elementos queremos reducirla ([reduce][reduce] - [PF][FP]) a un único elemento de la colección buscando:
+- La lógica de la selección es potestad de los elementos.
+- Evitar la utilización del ```if``` debido a como afecta negativamente la métrica de cobertura.
+
 Código a partir del cuál salimos en búsqueda de la mejora:
 
 ```java
@@ -23,3 +27,6 @@ public static int getInconsistencyValue(Environmet env) {
 
 }
 ```
+
+[reduce]: https://en.wikipedia.org/wiki/Fold_(higher-order_function)
+[FP]: https://en.wikipedia.org/wiki/Functional_programming
