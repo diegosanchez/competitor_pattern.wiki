@@ -28,5 +28,8 @@ public static int getInconsistencyValue(Environmet env) {
 }
 ```
 
+Aquí el código completo en: 
+- [java](https://github.com/diegosanchez/competitor_pattern)
+
 [reduce]: https://en.wikipedia.org/wiki/Fold_(higher-order_function)
 [FP]: https://en.wikipedia.org/wiki/Functional_programming
