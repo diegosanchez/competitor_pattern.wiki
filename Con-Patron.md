@@ -7,8 +7,9 @@ Los beneficios pueden enumerarse como las soluciones a los problemas listados en
 
 Diagrama de clases:
 
-[diagrama_clases][diagrama_clases]
+[diagram_of_clases][diagram_of_clases]
  
 
 
 [sin_patron]: https://github.com/diegosanchez/competitor_pattern/wiki/Sin-Patron
+[diagram_of_clases]: https://github.com/diegosanchez/competitor_pattern/wiki/with_pattern/diagrama_of_clases.png
