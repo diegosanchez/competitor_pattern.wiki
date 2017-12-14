@@ -4,6 +4,7 @@
 ### Soluciones
 
 - [Sin Patrón](https://github.com/diegosanchez/competitor_pattern/wiki/Sin-Patron)
+- [Con Patrón](https://github.com/diegosanchez/competitor_pattern/wiki/Con-Patron)
 
 
 #### Por lenguaje
