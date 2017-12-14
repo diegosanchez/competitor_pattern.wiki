@@ -7,7 +7,7 @@ Los beneficios pueden enumerarse como las soluciones a los problemas listados en
 
 Diagrama de clases:
 
-[diagram_of_clases][diagram_of_clases]
+![diagram_of_clases][diagram_of_clases]
  
 
 
