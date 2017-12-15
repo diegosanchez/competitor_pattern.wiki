@@ -47,9 +47,13 @@ public class EntityBar implements Competitor {
 public class EntityFoo implements Competitor {
 
     public Competitor challenge(Competitor another) {
+        // It allways prevails 
         return this;
     }
 
+    public boolean equals(Object another) {
+        return this.getClass().equals( another.getClass() );
+    }
 }
 ```
 
