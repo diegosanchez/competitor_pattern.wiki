@@ -18,12 +18,8 @@ Esta es la porción de código que hace la reducción:
 
 ```java
     public Competitor winner() {
-        return this.competitors
-                .stream()
-                .reduce(new NullEntity(), (Competitor a, Competitor b) -> {
-                    return a.challenge(b);
-                });
-
+        return this.competitors.stream()
+                .reduce(new NullEntity(), (Competitor a, Competitor b) -> a.challenge(b) );
     };
 ```
 
