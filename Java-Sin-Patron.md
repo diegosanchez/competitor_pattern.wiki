@@ -72,7 +72,13 @@ public class NullLeakEntity implements Entity {
 
 Buscamos siempre devolver una ```Entity``` para evitar la utilización de ```null``` haciendo uso del patrón Null.  
 
-Como resultado de implementar esto obtuvimos el siguiente reporte de cobertura.
+## Como funciona?
+
+En este caso la implementación es obvia. Se trata de hacer una búsqueda en la colección utilizando el criterio oculto en ```happens```.
+
+Código [aquí][code_complete]
+
+## Calidad y cobertura
 
 ![java coverage][1]
 
