@@ -19,7 +19,11 @@ Esta es la porción de código que hace la reducción:
 ```java
     public Competitor winner() {
         return this.competitors.stream()
-                .reduce(new NullEntity(), (Competitor a, Competitor b) -> a.challenge(b) );
+                .reduce(
+                    new NullEntity(), 
+                    (Competitor a, Competitor b) -> a.challenge(b) 
+                );
+
     };
 ```
 
