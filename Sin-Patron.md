@@ -5,6 +5,10 @@ Al encarar la solución haciendo uso del if mediante la exposición de un mensaj
 - La decisión de quién es el ganador la toma ([EntityLeakCollection][EntityLeakCollection]) interpelando a las Entidades ([EntityBiz][EntityBiz], [EntityQux][EntityQux]) vía algún método que ellas exponen.
 - El punto anterior conlleva un riesgo potencial de violar el ocultamiento de la información.
 
+## Ejemplos de implementación
+
+- [Java](https://github.com/diegosanchez/competitor_pattern/wiki/Java-Sin-Patron)
+
 [EntityBiz]: https://github.com/diegosanchez/competitor_pattern/blob/master/java/src/main/java/com/fiuba/app/reduceCoverageLeak/EntityBiz.java
 [EntityQux]: https://github.com/diegosanchez/competitor_pattern/blob/master/java/src/main/java/com/fiuba/app/reduceCoverageLeak/EntityQux.java
 [EntityLeakCollection]: https://github.com/diegosanchez/competitor_pattern/blob/master/java/src/main/java/com/fiuba/app/reduceCoverageLeak/EntityLeakCollection.java#L16
