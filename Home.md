@@ -26,7 +26,9 @@ public Entity winner() {
     return result;
 };
 ```
-## Dos estratégias
+
+## Dos estratégias posibles
+
 - [Solución sin patrón](https://github.com/diegosanchez/competitor_pattern/wiki/Sin-Patron)
 - [Solución con patrón](https://github.com/diegosanchez/competitor_pattern/wiki/Con-Patron)
 
