@@ -77,6 +77,8 @@ public class NullEntity implements Competitor {
  
 Código completo [aquí][code_complete].
 
+## Calidad y cobertura
+
 Como resultado de implementar esto obtuvimos el siguiente reporte de cobertura.
 
 ![java coverage][1]
