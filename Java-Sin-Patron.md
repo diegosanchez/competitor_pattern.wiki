@@ -1,4 +1,18 @@
-Código completo [aquí][code_complete]. Específicamente la implementación del [método winner][winner_code]. Esto es lo relevante:
+## Caso de prueba 
+
+```java
+    public void testBizAlwaysWin() {
+        Entity[]arrayOfEntities = {
+                new EntityBiz(),
+                new EntityQux()
+        };
+
+        EntityLeakCollection ec = new EntityLeakCollection(arrayOfEntities);
+        assertEquals(new EntityBiz(), ec.winner());
+    }
+```
+
+### Código que resuelve el requerimiento
 
 ```java
     public Entity winner() {
@@ -17,6 +31,43 @@ Código completo [aquí][code_complete]. Específicamente la implementación del
 
         return result;
     };
+```
+
+La estrategia que seguimos aquí es encontrar cuál entidad ocurre **primero** mediante la implementación del método ```happens```. Veamos como lo implementa cada entidad.
+
+### EntityBiz
+```java 
+public class EntityBiz implements Entity {
+
+    @Override
+    public boolean happens() {
+        return true;
+    }
+
+    // ... 
+}
+```
+
+### EntityQux
+
+```java
+public class EntityQux implements Entity {
+    @Override
+    public boolean happens() {
+        return false;
+    }
+}
+```
+
+### NullLeakEntity
+
+```java
+public class NullLeakEntity implements Entity {
+    @Override
+    public boolean happens() {
+        return false;
+    }
+}
 ```
 
 Buscamos siempre devolver una ```Entity``` para evitar la utilización de ```null``` haciendo uso del patrón Null.  
