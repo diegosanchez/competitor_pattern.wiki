@@ -51,9 +51,8 @@ public class EntityFoo implements Competitor {
         return this;
     }
 
-    public boolean equals(Object another) {
-        return this.getClass().equals( another.getClass() );
-    }
+    // ...
+
 }
 ```
 
