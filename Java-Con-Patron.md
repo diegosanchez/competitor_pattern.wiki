@@ -53,6 +53,16 @@ public class EntityFoo implements Competitor {
 }
 ```
 
+#### NullEntity
+
+```java
+public class NullEntity implements Competitor {
+    public Competitor challenge(Competitor another) {
+        return another;
+    }
+}
+```
+
 
 ## Como funciona?
 1. El reduce comienza con un valore inicial ([NullEntity][NullEntity]).
