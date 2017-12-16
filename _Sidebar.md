@@ -18,4 +18,4 @@
 #### Casos de éxito
 
 ##### Servicio de billing info
-- [Java]:(https://github.com/diegosanchez/competitor_pattern/wiki/Billing-Info)
+- [Billing Info]:(https://github.com/diegosanchez/competitor_pattern/wiki/Billing-Info)
