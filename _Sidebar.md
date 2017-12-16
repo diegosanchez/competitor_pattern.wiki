@@ -15,5 +15,5 @@
 - [JavaScript sin patrón](https://github.com/diegosanchez/competitor_pattern/wiki/JS-Sin-Patron)
 - [JavaScript con patrón](https://github.com/diegosanchez/competitor_pattern/wiki/JS-Con-Patron)
 
-#### Ejemplo de uso: Billing Info
-- [Billing Info]:(https://github.com/diegosanchez/competitor_pattern/wiki/Billing-Info)
+#### Ejemplo de uso:
+- [Billing Info](https://github.com/diegosanchez/competitor_pattern/wiki/Billing-Info)
